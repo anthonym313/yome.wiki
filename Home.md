@@ -2,7 +2,7 @@
 
 Yome is an invoice creator application that allows businesses to create downloadable invoices, keep track of how much they've been paid and create a database of client information.
 
-## Feature List
+## [Feature List](https://github.com/anthonym313/yome/wiki/Feature-List)
 List of all features needed for Minimal Viable Product
 
 ## User Stories and Acceptance Criteria
