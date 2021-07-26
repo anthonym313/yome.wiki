@@ -8,7 +8,7 @@ List of all features needed for Minimal Viable Product
 ## User Stories and Acceptance Criteria
 List of user stories for each MVP feature and their acceptance criteria.
 
-## Wireframe
+## [Wireframe](https://github.com/anthonym313/yome/wiki/WireFrame)
 Sketch of the some of the more pertinent pages in the site.
 
 ## Database Schema
