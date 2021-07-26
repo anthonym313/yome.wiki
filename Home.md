@@ -1,1 +1,19 @@
-Welcome to the 💸yome wiki!
+# Welcome to the 💸yome wiki!
+
+Yome is an invoice creator application that allows businesses to create downloadable invoices, keep track of how much they've been paid and create a database of client information.
+
+## Feature List
+List of all features needed for Minimal Viable Product
+
+## User Stories and Acceptance Criteria
+List of user stories for each MVP feature and their acceptance criteria.
+
+## Database Schema
+Schema of the PostgreSQL database.
+
+## Frontend Routes
+Routes that render an Styled Page that the user interacts with.
+
+## API Routes
+API routes that return the JSON that will be used by the frontend routes for accessing the sites Database.
+
