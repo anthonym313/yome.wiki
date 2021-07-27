@@ -14,7 +14,7 @@ Sketch of the some of the more pertinent pages in the site.
 ## [Database Schema](https://github.com/anthonym313/yome/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
-## Frontend Routes
+## [Frontend Routes](https://github.com/anthonym313/yome/wiki/Frontend-Routes)
 Routes that render an Styled Page that the user interacts with.
 
 ## API Routes
