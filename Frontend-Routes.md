@@ -1,27 +1,34 @@
 # User Facing Routes
 
-`/`
+## `/`
+### Home Page
+This pages displays the general advertisement call to action information for the sites new customers
 
-`/login`
+## `/login`
+### Log in Page
+This page displays a log in form.
+Successful log-in redirects to `/invoices`
 
-`/signup`
+## `/signup`
+### Sign-up Page
+This page displays a bussiness sign Up form.
 
-`/features`
+## `/features`
 
-`/invoices`
+## `/invoices`
 
-`/invoices/:id`
+## `/invoices/:id`
 
-`/invoices/:id/payments`
+## `/invoices/:id/payments`
 
-`/new-invoice`
+## `/new-invoice`
 
-`/clients`
+## `/clients`
 
-`/clients/:id`
+## `/clients/:id`
 
-`settings`
+## `settings`
 
-`/page-not-found`
+## `/page-not-found`
 
-`upgrade`
+## `upgrade`
