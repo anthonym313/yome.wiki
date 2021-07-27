@@ -5,7 +5,7 @@ Yome is an invoice creator application that allows businesses to create download
 ## [Feature List](https://github.com/anthonym313/yome/wiki/Feature-List)
 List of all features needed for Minimal Viable Product
 
-## User Stories and Acceptance Criteria
+## [User Stories and Acceptance Criteria](https://github.com/anthonym313/yome/wiki/User-Stories)
 List of user stories for each MVP feature and their acceptance criteria.
 
 ## [Wireframe](https://github.com/anthonym313/yome/wiki/WireFrame)
