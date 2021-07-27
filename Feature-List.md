@@ -9,6 +9,9 @@
 - Owners can create, view, delete, and edit their invoices
 - Owners can download the invoice as a pdf so that they can send it in an email, or print it.
 
+## Items
+- Owners can create view and delete items from their invoices
+
 ## Clients
 - Owners can create a client, view the clients information edit the client and delete the client.
 
