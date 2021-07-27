@@ -11,7 +11,7 @@ List of user stories for each MVP feature and their acceptance criteria.
 ## [Wireframe](https://github.com/anthonym313/yome/wiki/WireFrame)
 Sketch of the some of the more pertinent pages in the site.
 
-## Database Schema
+## [Database Schema](https://github.com/anthonym313/yome/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
 ## Frontend Routes
