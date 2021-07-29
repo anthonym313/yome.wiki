@@ -31,6 +31,9 @@ This page displays invoice information and a form to add payment information
 ## `/new-invoice`
 This page displays a form to create a new invoice.
 
+## `/new-client`
+This page displays a form to create a new client.
+
 ## `/clients`
 This page displays all of the clients that the current business has
 
