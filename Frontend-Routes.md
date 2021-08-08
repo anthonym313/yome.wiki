@@ -15,7 +15,7 @@ This page displays a business sign Up form.
 Successful sign up redirects to `/invoices`
 
 ## `/features`
-### Features
+### Features (Future Feature)
 This page displays some of the key features of the site and user experience and capabilities.
 There is a call to action button that redirects to user `signup`
 
@@ -25,7 +25,7 @@ This page displays all of the current business owner invoices information
 ## `/invoices/:id`
 This page displays individual invoices
 
-## `/invoices/:id/payments`
+## `/invoices/:id/payments` (Future Feature)
 This page displays invoice information and a form to add payment information
 
 ## `/new-invoice`
@@ -48,5 +48,5 @@ A owner is able to edit their information on this page.
 This page displays a message to the user that they have navigated to a page that isn't in use on the site or that they don't have access to. 
 It has a button to redirect them back to the site.
 
-## `upgrade`
+## `upgrade` (Future Feature)
 This page displays information about how to get in contact with the owner of the web application for hiring and networking purposes.
